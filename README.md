@@ -25,7 +25,7 @@ Je programme en **C** et en **Python**, et je m'intéresse à l'analyse de donn�
 
 - **[push_swap](https://github.com/Kaki-fit/Programming-Fundamentals/tree/main/push_swap)** (C, en binôme) : tri d'entiers avec deux piles et 11 opérations. Trois algorithmes, et un mode adaptatif qui choisit selon la taille et le désordre des données.
 - **[ft_printf](https://github.com/Kaki-fit/Programming-Fundamentals/tree/main/printf)** (C) : réécriture de `printf` avec les fonctions variadiques.
-- **[get_next_line](https://github.com/Kaki-fit/Programming-Fundamentals/tree/main/G_N_L)** (C) : lecture d'un fichier ligne par ligne, quelle que soit la taille du buffer.
+- **[get_next_line](https://github.com/Kaki-fit/Programming-Fundamentals/tree/main/G_N_L)** (C) : lecture d'un fichier ligne par ligne.
 - **[Libft](https://github.com/Kaki-fit/Programming-Fundamentals/tree/main/Libft)** (C) : ma bibliothèque de fonctions de base (chaînes, mémoire, listes chaînées).
 - **[Cosmic Data](https://github.com/Kaki-fit/Python-Fondamentals/tree/main/Python_Complex/Cosmic_Data)** (Python) : validation de données avec Pydantic.
 - **[Data Deck](https://github.com/Kaki-fit/Python-Fondamentals/tree/main/Python_Complex/Data_Deck)** (Python) : design patterns Abstract Factory et Strategy.

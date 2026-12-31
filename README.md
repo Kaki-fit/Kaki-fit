@@ -1,4 +1,4 @@
-# Bonjour, je suis Kais 👋
+# Kais pour vous servir 👋
 
 Étudiant en informatique à **[42 Paris](https://42.fr)** depuis avril 2026.
 Je programme en **C** et en **Python**, et je m'intéresse à l'analyse de données.
